@@ -1,0 +1,185 @@
+
+# THÔNG TIN TUYỂN SINH HỆ ĐẠI HỌC CHÍNH QUY NĂM 2025
+
+**Mã trường:** CMC  
+🎁 **Tặng laptop cho 100% sinh viên nhập học năm 2025**
+
+Thí sinh nhập học Trường Đại học CMC năm 2025 sẽ được tặng 1 chiếc laptop nếu thỏa mãn ít nhất một trong các tiêu chí sau:
+
+- Tham dự kỳ thi Đánh giá năng lực của Trường Đại học CMC (CMC-TEST) năm 2025.  
+- Đặt CMC là nguyện vọng 1 trên hệ thống tuyển sinh chung của Bộ GD&ĐT và hoàn tất phí giữ học bổng, ưu đãi.  
+- Tổng điểm học tập THPT HK1 lớp 12 hoặc cả năm lớp 12 theo tổ hợp môn đạt từ **31,00/40,00 điểm trở lên**.
+
+---
+
+## 1. Ngành/Chương trình đào tạo, mã xét tuyển, chỉ tiêu và tổ hợp xét tuyển
+
+**Mã trường:** CMC  
+**Chỉ tiêu:** 1.510/14 ngành trong CTĐT
+
+| Mã XT | Ngành/Chương trình đào tạo | Chỉ tiêu | Tổ hợp xét tuyển |
+|-------|-----------------------------|----------|-------------------|
+| IT    | Công nghệ Thông tin         | 250      | Toán × 2 + 2 môn bất kỳ |
+| CS    | Khoa học máy tính           | 250      | Toán × 2 + 2 môn bất kỳ |
+| AI    | Trí tuệ nhân tạo            | 80       | Toán × 2 + 2 môn bất kỳ |
+| SE    | Kỹ thuật phần mềm           | 80       | Toán × 2 + 2 môn bất kỳ |
+| EC    | CNKT Điện tử - Viễn thông   | 50       | Toán × 2 + 2 môn bất kỳ |
+| BA    | Quản trị Kinh doanh         | 150      | Toán + Văn + 2 môn bất kỳ |
+| MK    | Digital Marketing           | 135      | Toán + Văn + 2 môn bất kỳ |
+| LS    | Logistics & QL chuỗi cung ứng | 100    | Toán + Văn + 2 môn bất kỳ |
+| EC    | Thương mại điện tử          | 80       | Toán + Văn + 2 môn bất kỳ |
+| GD    | Thiết kế Đồ họa             | 45       | Toán + Văn + 2 môn bất kỳ |
+| GA    | Đồ họa Game                 | 30       | Toán + Văn + 2 môn bất kỳ |
+| CL    | Ngôn ngữ Trung Quốc         | 80       | Toán + Văn + 2 môn bất kỳ |
+| KL    | Ngôn ngữ Hàn Quốc           | 75       | Toán + Văn + 2 môn bất kỳ |
+| JL    | Tiếng Nhật thương mại       | 75       | Toán + Văn + 2 môn bất kỳ |
+
+**Danh sách môn bất kỳ:** Ngữ văn, Vật lý, Hóa học, Sinh học, Ngoại ngữ, Địa lí, Lịch sử, GD Kinh tế - Pháp luật, Tin học, Công nghệ.
+
+---
+
+## 2. Phương thức tuyển sinh 2025
+
+### Phương thức 1 (CMC401): Thi CMC–TEST
+- Thi trắc nghiệm trên máy tính gồm:
+  - Toán học: 30 câu
+  - Tiếng Anh: 30 câu
+  - Tư duy logic: 20 câu
+
+### Phương thức 2 (CMC200): Xét học bạ THPT
+- Công nghệ/Kỹ thuật:
+  ```
+  Điểm xét = Toán × 2 + Môn 1 + Môn 2
+  ```
+- Các ngành khác:
+  ```
+  Điểm xét = Toán + Văn + Môn 1 + Môn 2
+  ```
+
+Nếu sử dụng CCNNQT:
+- Công nghệ/Kỹ thuật:
+  ```
+  Điểm xét = Toán × 2 + Môn 1 + Điểm quy đổi CCNNQT
+  ```
+- Các ngành khác:
+  ```
+  Điểm xét = Toán + Văn + Môn 1 + Điểm quy đổi CCNNQT
+  ```
+
+### Phương thức 3 (CMC100): Thi tốt nghiệp THPT
+- Có cộng điểm ưu tiên (nếu có)
+
+### Phương thức 4 (CMC303): Xét tuyển thẳng
+Gồm 7 nhóm đối tượng TT1 đến TT7, như học sinh giỏi quốc gia, học sinh trường chuyên, sở hữu chứng chỉ quốc tế...
+
+---
+
+## 3. Đăng ký thi CMC-TEST
+1. Truy cập [thituyen.cmcu.edu.vn](https://thituyen.cmcu.edu.vn)
+2. Nhập thông tin, tải CCCD (PDF hoặc ảnh)
+3. Nộp hồ sơ
+
+---
+
+## 4. Đăng ký xét tuyển
+
+### Hồ sơ cần chuẩn bị:
+- Học bạ THPT
+- CCCD
+- Chứng chỉ ngoại ngữ (nếu có)
+- Bằng tốt nghiệp (nếu có)
+- Giấy tờ minh chứng thành tích (nếu có)
+
+### Các bước:
+1. Truy cập [xettuyen.cmcu.edu.vn](https://xettuyen.cmcu.edu.vn)
+2. Tạo tài khoản
+3. Chọn phương thức, điền thông tin, tải hồ sơ
+4. Nộp hồ sơ
+
+Địa chỉ nộp hồ sơ trực tiếp:  
+**84C Nguyễn Thanh Bình, Hà Đông, Hà Nội**
+
+---
+
+## 5. Chính sách ưu tiên
+Theo quy định của Bộ GD&ĐT
+
+---
+
+## 6. Học bổng và hỗ trợ tài chính
+Học bổng “CMC – Vì bạn xứng đáng” trị giá **96 tỷ đồng**  
+Chi tiết tại: [cmcu.edu.vn/chinh-sach-hoc-bong](https://cmcu.edu.vn/chinh-sach-hoc-bong)
+
+---
+
+## 7. Lệ phí tuyển sinh
+
+- Thi CMC-TEST: **Miễn phí**
+- Xét tuyển: **50.000đ/thí sinh**
+- Phí giữ học bổng/ưu đãi: **5.000.000đ**
+- Trên hệ thống Bộ: Theo quy định
+
+---
+
+## 8. Thời gian tuyển sinh 2025
+
+### CMC-TEST:
+
+| Đợt | Đăng ký | Thi |
+|-----|---------|-----|
+| 1   | 11/02 – 10/03 | 29/03 |
+| 2   | 11/03 – 10/04 | 19/04 |
+| 3   | 11/04 – 07/05 | 17/05 |
+
+### Xét tuyển phương thức 1, 2, 4:
+- Đợt 1: 20/01 – 28/02
+- Đợt 2: 01/03 – 31/03
+- Đợt 3: 01/04 – 30/04
+- Đợt 4: 01/05 – 31/05
+- Đợt 5: 01/06 – 30/06
+- Đợt 6: 01/07 – 07/07
+
+---
+
+## 9. Thông tin chuyển khoản
+
+### Phí giữ học bổng:
+- **STK:** 12010001706688  
+- **Ngân hàng:** BIDV – Sở Giao dịch 1  
+- **Nội dung:** `[Mã hồ sơ] – [Họ tên] – PHI GIU HOC BONG HOAC UU DAI`
+
+### Học phí:
+- **Nội dung:** `[MSSV] – [Họ tên] – HOC PHI`
+
+---
+
+## PHỤ LỤC
+
+### Phụ lục 1 – Quy đổi chứng chỉ ngoại ngữ
+
+| IELTS | HSK | JLPT | TOPIK | Điểm quy đổi |
+|-------|-----|------|-------|---------------|
+| 5.0   | 4   | -    | -     | 8.00          |
+| 5.5   | -   | N3   | 4     | 8.50          |
+| 6.0   | -   | N3   | 4     | 9.00          |
+| 6.5   | -   | N3   | 4     | 9.25          |
+| 7.0   | 5   | N3   | 4     | 9.50          |
+| 7.5   | -   | N3   | 4     | 9.75          |
+| 8.0–9.0 | 6 | N2/N1| 5     | 10.00         |
+
+### Phụ lục 2 – Chứng chỉ quốc tế
+
+| Chứng chỉ | Điểm tối thiểu | Thang điểm |
+|-----------|----------------|------------|
+| SAT       | 1100/1600 hoặc 1450/2400 | 1600 hoặc 2400 |
+| ACT       | 22             | 36         |
+| A-Level   | C (E–A*)       | -          |
+
+### Phụ lục 3 – Quy đổi tiếng Anh quốc tế
+
+| IELTS | TOEFL iBT | TOEIC | APTIS | CEFR |
+|-------|------------|--------|--------|------|
+| 4.5   | 42         | 275    | B1     | B1   |
+| 5.5   | 72         | 400    | B2     | B2   |
+| 6.5   | 95         | 490    | C1     | C1   |
+| 8.0   | 114        | >500   | C2     | C2   |

@@ -1,0 +1,41 @@
+
+```
+BẢNG CHI TIẾT HỌC PHÍ NĂM 2025
+
+1. HỌC PHÍ GIAI ĐOẠN CHÍNH KHÓA
+BẢNG HỌC PHÍ NĂM 2025/1 HỌC KỲ
+
+NGÀNH HỌC                      NĂM 1 (HỌC KỲ 1-3)   NĂM 2 (HỌC KỲ 4-6)   NĂM 3 (HỌC KỲ 7-9)
+Công nghệ Thông tin             13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Khoa học máy tính               13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Trí tuệ nhân tạo                13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Kỹ thuật phần mềm               13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Công nghệ Kỹ thuật Điện tử - 
+Viễn thông                      13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Công nghệ Robot thông minh      13,650,000 VNĐ       19,110,000 VNĐ       21,840,000 VNĐ
+Quản trị Kinh doanh             12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Digital Marketing               12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Logistics & QL chuỗi cung ứng   12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Thương mại điện tử              12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Thiết kế Đồ họa                 12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Đồ họa Game                     12,600,000 VNĐ       17,640,000 VNĐ       20,160,000 VNĐ
+Ngôn ngữ Trung Quốc             11,550,000 VNĐ       16,170,000 VNĐ       18,480,000 VNĐ
+Ngôn ngữ Hàn Quốc               11,550,000 VNĐ       16,170,000 VNĐ       18,480,000 VNĐ
+Tiếng Nhật thương mại           11,550,000 VNĐ       16,170,000 VNĐ       18,480,000 VNĐ
+
+2. HỌC PHÍ CHƯƠNG TRÌNH TIẾNG ANH
+- Sau khi nhập học, sinh viên được làm bài kiểm tra tiếng Anh đầu vào và được xếp lớp phù hợp với trình độ tương ứng.
+- Sinh viên cần có chứng chỉ Tiếng Anh quốc tế tương đương IELTS 4.5 trở lên trước khi bước vào học kỳ chính khóa (học kỳ 1). Hoặc hoàn thành cấp độ 4 chương trình tiếng Anh của Trường Đại học CMC.
+
+CẤP ĐỘ        ĐẦU RA                  ĐỐI CHIẾU KNLNNVN   ĐỐI CHIẾU CEFR   HỌC PHÍ/1 CẤP ĐỘ
+Tiếng Anh cấp độ 1  Tương đương IELTS 3.0  Bậc 1            A1             10,000,000 VNĐ
+Tiếng Anh cấp độ 2  Tương đương IELTS 3.5  Bậc 2            A2             10,000,000 VNĐ
+Tiếng Anh cấp độ 3  Tương đương IELTS 4.0  Giữa bậc 2-3     A2+            10,000,000 VNĐ
+Tiếng Anh cấp độ 4  Tương đương IELTS 4.5  Bậc 3            B1             10,000,000 VNĐ
+
+Học phí ngành Ngôn ngữ Trung Quốc được chia theo từng năm học và học kỳ:
+
+Năm 1 (Học kỳ 1-3): 11,550,000 VNĐ/học kỳ
+Năm 2 (Học kỳ 4-6): 16,170,000 VNĐ/học kỳ
+Năm 3 (Học kỳ 7-9): 18,480,000 VNĐ/học kỳ
+```

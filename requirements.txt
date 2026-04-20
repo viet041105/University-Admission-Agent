@@ -1,0 +1,61 @@
+# requirements.txt
+# Dependencies cho he thong RAG Tuyen Sinh
+# Cai dat: pip install -r requirements.txt
+
+# ---------------------------------------------------------------------------
+# Core RAG framework
+# ---------------------------------------------------------------------------
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+
+# ---------------------------------------------------------------------------
+# LLM / Embedding
+# ---------------------------------------------------------------------------
+openai>=1.30.0                    # OpenRouter dung OpenAI-compatible API
+sentence-transformers>=2.7.0      # Embedding + Cross-encoder reranker
+
+# ---------------------------------------------------------------------------
+# Vector search
+# ---------------------------------------------------------------------------
+faiss-cpu>=1.8.0                  # Dense vector index (dung cpu, khong can GPU)
+rank-bm25>=0.2.2                  # BM25 sparse search
+
+# ---------------------------------------------------------------------------
+# PDF parsing
+# ---------------------------------------------------------------------------
+pdfplumber>=0.11.0                # Primary PDF parser (layout-aware)
+pymupdf>=1.24.0                   # Fallback PDF parser (nhanh hon, it layout hon)
+
+# ---------------------------------------------------------------------------
+# Numerics
+# ---------------------------------------------------------------------------
+numpy>=1.26.0
+
+# ---------------------------------------------------------------------------
+# UI
+# ---------------------------------------------------------------------------
+streamlit>=1.35.0
+
+# ---------------------------------------------------------------------------
+# Utilities
+# ---------------------------------------------------------------------------
+python-dotenv>=1.0.0              # Neu muon dung .env cho API key (tuy chon)
+
+# ---------------------------------------------------------------------------
+# OCR Pipeline (hoc ba)
+# ---------------------------------------------------------------------------
+# GPU version — requires CUDA 11.8+:
+#   pip install paddlepaddle-gpu==2.6.1.post120 -f https://www.paddlepaddle.org.cn/whl/windows/mkl/avx/stable.html
+# CPU version (uncomment if no GPU):
+#   pip install paddlepaddle
+paddlepaddle-gpu
+paddleocr>=2.7.0,<3.0.0
+opencv-python
+
+# ---------------------------------------------------------------------------
+# MCP Server
+# ---------------------------------------------------------------------------
+mcp
+
