@@ -1,5 +1,0 @@
-- Cơ sở 2 của nhà trường đào tạo các khoa Công nghệ thông tin và truyền thông, Kinh doanh và quản lý, Ngôn ngữ, Vi điện tử và viễn thông, Đại cương. 
-
-- Môn giáo dục thể chất và Giáo dục Quôc phòng an ninh không học tại nhà trường mà sẽ học bên ngoài.
-
-- Chuẩn đầu ra tiếng Anh của nhà trường tương đương với IELTS 4.5
